@@ -15,11 +15,11 @@ export const routes: Routes = [
         component: Login,
         // canActivate: [NoAuthGuard]
     },
-    // {
-    //     path: 'food',
-    //     loadChildren: () => import('./pages/food/food.routes').then(m => m.FOOD_ROUTES),
-    //     // canActivate: [AuthGuard]
-    // },
+    {
+        path: 'home',
+        loadChildren: () => import('./home/home.routes').then(m => m.HOME_ROUTES),
+        // canActivate: [AuthGuard]
+    },
     { 
         path: '**',
         redirectTo: '/auth/login'
