@@ -1,0 +1,32 @@
+<div class="main-container">
+  <h2>Detalle de Sensor</h2>
+
+  <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+    <p-card header="Sensor">
+      <div class="metric">{{sensorName}}</div>
+    </p-card>
+    <p-card header="Último Valor">
+      <div class="metric">{{lastValue}} °C</div>
+    </p-card>
+    <p-card header="Timestamp">
+      <div class="metric">{{history[0].timestamp}}</div>
+    </p-card>
+  </div>
+
+  <p-card header="Histórico de valores">
+    <p-table [value]="history" [paginator]="true" [rows]="5">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Timestamp</th>
+          <th>Valor</th>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="body" let-row>
+        <tr>
+          <td>{{row.timestamp}}</td>
+          <td>{{row.valor}}</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </p-card>
+</div>

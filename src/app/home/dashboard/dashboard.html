@@ -1,0 +1,41 @@
+<div class="main-container">
+  <h2>Dashboard</h2>
+
+  <div class="metrics-cards" style="display:flex; gap:1rem; flex-wrap:wrap;">
+    <p-card header="Temperatura">
+      <div class="metric">{{data[0].temperatura}} °C</div>
+    </p-card>
+    <p-card header="Humedad">
+      <div class="metric">{{data[0].humedad}} %</div>
+    </p-card>
+    <p-card header="Uptime">
+      <div class="metric">{{data[0].uptime}} s</div>
+    </p-card>
+    <p-card header="WiFi RSSI">
+      <div class="metric">{{data[0].wifi_rssi}} dBm</div>
+    </p-card>
+  </div>
+
+  <p-card header="Datos Recientes">
+    <p-table [value]="data" [paginator]="true" [rows]="5">
+      <ng-template pTemplate="header">
+        <tr>
+          <th>Timestamp</th>
+          <th>Temperatura</th>
+          <th>Humedad</th>
+          <th>WiFi RSSI</th>
+          <th>Uptime</th>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="body" let-row>
+        <tr>
+          <td>{{row.timestamp}}</td>
+          <td>{{row.temperatura}}</td>
+          <td>{{row.humedad}}</td>
+          <td>{{row.wifi_rssi}}</td>
+          <td>{{row.uptime}}</td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </p-card>
+</div>
