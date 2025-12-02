@@ -1,1 +1,20 @@
 /* You can add global styles to this file, and also import other style files */
+@import "primeicons/primeicons.css";
+
+
+@font-face {
+    font-family: 'TitleFont';
+    src: url('/public/assets/fonts/Rowdies/Rowdies-Bold.ttf') format('truetype');
+}
+
+:root {
+    --secondary-color: #5E5E5E;
+    --orange-twilight-color: #FF7A00;
+    --green-light-color: #83F35B;
+    --gray-light-color: #D9D9D9;
+}
+
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+}
