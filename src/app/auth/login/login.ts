@@ -1,6 +1,5 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
-import { RouterLink } from '@angular/router';
 import { ButtonModule } from 'primeng/button';
 import { FloatLabelModule } from 'primeng/floatlabel';
 import { InputGroupModule } from 'primeng/inputgroup';
@@ -19,7 +18,6 @@ import { PasswordModule } from 'primeng/password';
     FloatLabelModule,
     InputTextModule,
     PasswordModule,
-    RouterLink,
 ],
   templateUrl: './login.html',
   styleUrl: './login.css'

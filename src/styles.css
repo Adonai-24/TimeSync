@@ -4,7 +4,7 @@
 
 @font-face {
     font-family: 'TitleFont';
-    src: url('/public/assets/fonts/Rowdies/Rowdies-Bold.ttf') format('truetype');
+    src: url('/assets/fonts/Rowdies/Rowdies-Bold.ttf') format('truetype');
 }
 
 :root {
